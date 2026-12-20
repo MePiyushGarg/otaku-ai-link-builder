@@ -1,0 +1,1 @@
+# Optional: add one product URL per line if sitemap discovery misses product pages.

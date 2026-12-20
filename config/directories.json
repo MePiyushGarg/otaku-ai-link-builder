@@ -1,0 +1,17 @@
+{
+  "directories": [
+    {
+      "name": "EXAMPLE - replace with a real approved directory API",
+      "enabled": false,
+      "endpoint": "https://directory.example/api/listings",
+      "method": "POST",
+      "auth_secret_name": "EXAMPLE_DIRECTORY_TOKEN",
+      "payload_template": {
+        "name": "{{brand_name}}",
+        "website": "{{site_url}}",
+        "description": "{{description}}"
+      },
+      "success_indicator": "id"
+    }
+  ]
+}

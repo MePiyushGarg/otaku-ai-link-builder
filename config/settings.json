@@ -1,0 +1,21 @@
+{
+  "site_url": "https://otakuoriginals.shop",
+  "brand_name": "OtakuOriginals",
+  "brand_description": "An India-based online store for anime figures, manga, collectibles and anime merchandise.",
+  "niche_terms": [
+    "anime figures",
+    "anime collectibles",
+    "manga",
+    "Demon Slayer figures",
+    "anime merchandise",
+    "Japanese pop culture collectibles"
+  ],
+  "competitor_domains": [],
+  "max_products": 40,
+  "max_search_queries": 12,
+  "max_prospects_per_query": 8,
+  "request_timeout_seconds": 15,
+  "auto_submit": false,
+  "gemini_model": "gemini-2.5-flash",
+  "user_agent": "OtakuOriginalsBacklinkResearch/1.0 (+https://otakuoriginals.shop)"
+}
